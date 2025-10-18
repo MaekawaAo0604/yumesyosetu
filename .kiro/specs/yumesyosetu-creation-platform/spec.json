@@ -1,0 +1,23 @@
+{
+  "feature_name": "yumesyosetu-creation-platform",
+  "project_description": "起床直後・夜間初回アンロックの\"処理できない時間\"を創作（短編）と収益に変換するプラットフォーム。WAKE/NIGHT認証で真実性を担保し、音声30-90秒から短編800-1200字を自動生成。直販（単話/合本）＋広告（無制限）で黒字運用を実現。AWSサーバレス、Next.js、React Native(Expo)で構築。",
+  "created_at": "2025-10-15T00:00:00Z",
+  "updated_at": "2025-10-15T20:15:00Z",
+  "language": "japanese",
+  "phase": "tasks-generated",
+  "approvals": {
+    "requirements": {
+      "generated": true,
+      "approved": true
+    },
+    "design": {
+      "generated": true,
+      "approved": true
+    },
+    "tasks": {
+      "generated": true,
+      "approved": false
+    }
+  },
+  "ready_for_implementation": false
+}
