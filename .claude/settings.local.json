@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell.exe -Command \"Get-Command gh -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source\")",
+      "Bash(powershell.exe -Command \"Get-Content create-project-tasks.ps1 -Encoding UTF8 | Set-Content create-project-tasks-utf8.ps1 -Encoding UTF8\")",
+      "Bash(git checkout -b feature/phase3-frontend)",
+      "Bash(npx --version)",
+      "Bash(npx create-expo-app@latest yumesyosetu-mobile --template blank-typescript)",
+      "Bash(npm install @react-navigation/native @react-navigation/stack @react-navigation/bottom-tabs react-native-screens react-native-safe-area-context zustand axios)",
+      "Bash(npm install --save-dev @typescript-eslint/eslint-plugin @typescript-eslint/parser eslint-config-prettier eslint-plugin-prettier prettier eslint-plugin-react eslint-plugin-react-native)",
+      "Bash(npm run format)",
+      "Bash(npm run lint)",
+      "Bash(del .eslintrc.js .eslintignore)",
+      "Bash(npm install --save-dev @eslint/js)",
+      "Bash(npm uninstall @react-navigation/native @react-navigation/stack @react-navigation/bottom-tabs react-native-screens react-native-safe-area-context)",
+      "Bash(npx expo install @react-navigation/native @react-navigation/bottom-tabs @react-navigation/stack)",
+      "Bash(npx expo install react-native-screens react-native-safe-area-context)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
